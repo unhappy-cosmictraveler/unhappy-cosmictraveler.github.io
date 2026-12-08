@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta property="og:title" content="우주여행자 언해피 Unhappy the Cosmic Traveler">
+        <meta property="og:description" content="우주로 메시지를 보내는 도전 ＜언해피, 우주를 향해 쏴라!＞ | Unhappy, Shoot for the Stars!">
+        <meta property="og:image" content="https://unhappy-cosmictraveler.life/img/01.jpg">
+        <meta property="og:url" content="https://unhappy-cosmictraveler.life">
+        <meta property="og:type" content="website">
+        <meta name="naver-site-verification" content="2a274f2f5c04081448a1a0b5a9b1910e1ecb170e" />
+        <meta name="description" content="우주여행자 언해피(Unhappy the Cosmic Traveler)의 공식 웹사이트. 유튜브 채널 '우주여행자 언해피'에서 우주로 메시지를 보내는 도전 ＜언해피, 우주를 향해 쏴라!＞를 기록합니다.">
+        <link rel="canonical" href="https://unhappy-cosmictraveler.life/">
+        <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "우주여행자 언해피",
+  "alternateName": [
+    "Unhappy the Cosmic Traveler",
+    "언해피",
+    "Unhappy",
+    "언해피서킷",
+    "Unhappy Circuit"
+  ],
+  "url": "https://unhappy-cosmictraveler.life/",
+  "image": "https://unhappy-cosmictraveler.life/img/00.jpg",
+  "description": "우주를 향해 메시지를 보내는 프로젝트 ＜언해피, 우주를 향해 쏴라!＞를 기록하는 뉴미디어 아티스트. A new media artist documenting \"Unhappy, Shoot for the Stars!\", a project to send messages into space.",
+  "sameAs": [
+    "https://www.youtube.com/@unhappy.cosmictraveler",
+    "https://www.youtube.com/channel/UCbwTJTHirmqJgo-vgnq24gw",
+    "https://www.instagram.com/unhappy.cosmictraveler",
+    "https://www.unhappycircuit.com/",
+    "https://transmission-hangeul.space/"
+  ]
+}
+        </script>
+        <title>우주여행자 언해피 Unhappy the Cosmic Traveler</title>
+        <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    </head>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            color: white;
+            font-family: 'NotoSansKR-R', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            width: 100%;            
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            max-width: 1080px;
+            margin: 20px;
+        }
+        .photo-text {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+        .photo-text img {
+            width: 100%;
+            height: auto;
+        }
+        .photo-text .text {
+            width: 100%;
+            margin-left: 0;
+            margin-top: 20px;
+            text-align: center;
+        }
+        .photo-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            width: 100%;
+        }
+        .photo-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .photo-item img {
+            width: 200px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        .photo-item button {
+            width: 100%;
+            background-color: black;
+            color: white;
+            border: 1px solid white;
+            padding: 10px;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        .photo-item button:hover {
+            background-color: white;
+            color: black;
+        }
+        .photo-item a.btn {
+            display: block;
+            box-sizing: border-box;
+            width: 100%;
+            background-color: black;
+            color: white;
+            border: 1px solid white;
+            padding: 10px;
+            margin: 5px 0;
+            text-align: center;
+            text-decoration: none;
+            font-size: 13.333px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: normal;
+        }
+        .photo-item a.btn:hover {
+            background-color: white;
+            color: black;
+        }
+        .latest-video {
+            width: 100%;
+            max-width: 720px;
+            margin: 0 auto 40px auto;
+            text-align: center;
+        }
+        .latest-video h3 {
+            font-weight: normal;
+            margin: 0 0 14px 0;
+            font-size: 18px;
+            letter-spacing: 0.05em;
+        }
+        .latest-video .frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border: 1px solid white;
+        }
+        .latest-video iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .responsive-br {
+            display: none;
+        }
+
+        /* ── 데스크톱 전체화면시 타이틀 크기: 한글 68px / 영문 36px */
+        .title-ko {
+            font-size: clamp(34px, 10vw, 68px);
+            font-weight: bold;
+        }
+        .title-en {
+            font-size: clamp(18px, 5.294vw, 36px);
+        }
+
+        @font-face {
+            font-family: 'NotoSansKR-R';
+            src: url('./fonts/NotoSansKR-Regular.otf') format('opentype');
+            font-weight: normal;
+            font-style: normal;
+        }
+        @media (max-width: 1080px) {
+            html, body {
+                justify-content: normal;            
+                height: auto;
+                width: auto%;
+                min-height: unset;
+            }
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .photo-text {
+                flex-direction: column;
+                align-items: center;
+            }
+            .photo-text img {
+                width: 100%;
+                max-width: 400px;
+            }
+            .photo-text .text {
+                width: 100%;
+                margin-left: 0;
+                text-align: center;
+                margin-top: 10px;
+            }
+            .photo-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            .photo-item {
+                width: 100%;
+                max-width: 200px;
+            }
+            .photo-item img {
+                width: 250px;
+            }
+            .photo-item button, .photo-item a.btn {
+                font-size: 15px;
+            }            
+            h2 {
+                text-align: center;
+            }
+            .responsive-br {
+                display: inline;
+            }
+        }
+
+        /* 스마트폰(폭 700px 이하): 한글 40px, 영문 20px 고정 */
+        @media (hover: none) and (pointer: coarse) and (max-width: 700px) {
+            .title-ko {
+                font-size: 40px;                          /* 한글 타이틀 폰트 크기 */
+                -webkit-text-stroke: 0.02em currentColor; /* 굵기 보정 */
+            }
+            .title-en {
+                font-size: 20px;                          /* 영문 타이틀 폰트 크기 */
+            }
+        }
+    </style>    
+    <body>
+        <div class="container">
+            <div class="photo-text">
+                <img src="./img/00.jpg" alt="우주여행자 언해피 Unhappy the Cosmic Traveler">
+                <div class="text">
+                    <h2>
+                        <span class="title-ko">우주여행자 언해피</span>
+                        <br>
+                        <span class="title-en">Unhappy the Cosmic Traveler</span>
+                    </h2>
+                    <p style="display: inline-block; text-align: left;">
+                        언해피는 광막한 우주를 향한 자신만의 여정을 계속 이어가고 있습니다.
+                        <br>
+                        우주를 여행 중인 여행자로서,
+                        <br>
+                        그는 삶의 의미를 거대한 우주적 맥락 속에서 이해하고자 합니다.
+                        <br>
+                        그리고 그 여정의 끝에서 진정한 행복을 발견하기를 바라고 있습니다.
+                        <br><br>
+                        Unhappy continues his journey through the universe.
+                        <br>
+                        As a “cosmic traveler”,
+                        <br>
+                        he seeks to understand the meaning of life within a cosmic context.
+                        <br>
+                        And at the end of that journey, he hopes to discover true happiness.
+                        <br><br>
+                    </p>
+                </div>
+            </div>            
+            <section class="latest-video">
+                <h3>언해피, 우주를 향해 쏴라! Unhappy, Shoot for the Stars!</h3>
+                <div class="frame">
+                    <iframe src="https://www.youtube.com/embed/videoseries?list=PLRe6j3VyPBq4"
+                        title="언해피, 우주를 향해 쏴라! Unhappy, Shoot for the Stars! 최신 영상"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                </div>
+            </section>
+            <div class="photo-grid">
+                <div class="photo-item">
+                    <img src="./img/01.jpg" alt="우주여행자 언해피 유튜브 채널 – 언해피, 우주를 향해 쏴라!">
+                    <a class="btn" href="https://www.youtube.com/@unhappy.cosmictraveler" target="_blank" rel="noopener" title="우주여행자 언해피 유튜브 채널">유튜브</a>
+                    <a class="btn" href="https://www.youtube.com/@unhappy.cosmictraveler" target="_blank" rel="noopener" title="Unhappy the Cosmic Traveler YouTube channel">YOUTUBE</a>
+                </div>
+                <br class="responsive-br">
+                <div class="photo-item">
+                    <img src="./img/02.jpg" alt="트랜스미션 한글 Transmission Hangeul">
+                    <a class="btn" href="https://transmission-hangeul.space/kor.html" target="_blank" rel="noopener">트랜스미션 한글</a>
+                    <a class="btn" href="https://transmission-hangeul.space/eng.html" target="_blank" rel="noopener">TRANSMISSION HANGEUL</a>
+                </div>
+                <br class="responsive-br">
+                <div class="photo-item">
+                    <img src="./img/03.jpg" alt="언해피서킷 Unhappy Circuit (2014~2023)">
+                    <a class="btn" href="https://www.unhappycircuit.com/kor.html" target="_blank" rel="noopener">언해피서킷(2014~2023)</a>
+                    <a class="btn" href="https://www.unhappycircuit.com/eng.html" target="_blank" rel="noopener">Unhappy Circuit (2014~2023)</a>
+                </div>
+                <br class="responsive-br">
+                <div class="photo-item">
+                    <img src="./img/04.jpg" alt="우주여행자 언해피 인스타그램 @unhappy.cosmictraveler">
+                    <a class="btn" href="https://www.instagram.com/unhappy.cosmictraveler" target="_blank" rel="noopener">@unhappy.cosmictraveler</a>
+                    <a class="btn" href="mailto:unhappy.cosmictraveler@gmail.com">unhappy.cosmictraveler<br class="responsive-br">@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
