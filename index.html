@@ -249,6 +249,19 @@
             }
         }
 
+        /* 모바일: 설명글의 고정 줄바꿈을 풀고 줄 길이를 고르게 */
+        @media (max-width: 700px) {
+            .photo-text .text p .lb,
+            .latest-video .desc .lb {
+                display: none;
+            }
+            .photo-text .text p,
+            .latest-video .desc {
+                text-wrap: balance;
+                word-break: keep-all;
+            }
+        }
+
         /* 스마트폰(폭 700px 이하): 한글 40px, 영문 20px 고정 */
         @media (hover: none) and (pointer: coarse) and (max-width: 700px) {
             .title-ko {
@@ -272,19 +285,19 @@
                     </h2>
                     <p style="display: inline-block; text-align: center;">
                         언해피는 광막한 우주를 향한 자신만의 여정을 계속 이어가고 있습니다.
-                        <br>
+                        <br class="lb">
                         우주를 여행 중인 여행자로서,
-                        <br>
+                        <br class="lb">
                         그는 삶의 의미를 거대한 우주적 맥락 속에서 이해하고자 합니다.
-                        <br>
+                        <br class="lb">
                         그리고 그 여정의 끝에서 진정한 행복을 발견하기를 바라고 있습니다.
                         <br><br>
                         Unhappy continues his journey through the universe.
-                        <br>
+                        <br class="lb">
                         As a “cosmic traveler”,
-                        <br>
+                        <br class="lb">
                         he seeks to understand the meaning of life within a cosmic context.
-                        <br>
+                        <br class="lb">
                         And at the end of that journey, he hopes to discover true happiness.
                         <br><br>
                     </p>
@@ -302,15 +315,15 @@
                 <h3><span class="h3-ko">언해피, 우주를 향해 쏴라!</span><br><span class="h3-en">Unhappy, Shoot for the Stars!</span></h3>
                 <p class="desc">
                     광막한 우주 그 어딘가에 있을 외계 지성체에게
-                    <br>
+                    <br class="lb">
                     우리 인간의 언어를 알려 줄 새로운 우주 메시지를 만들어 보내려는
-                    <br>
+                    <br class="lb">
                     언해피의 조금은 엉뚱하지만 가슴 뛰는 좌충우돌 우주 도전기!
                     <br><br>
                     This is Unhappy's cosmic journey
-                    <br>
+                    <br class="lb">
                     to create and send a new interstellar message
-                    <br>
+                    <br class="lb">
                     that will teach our human language to extraterrestrial intelligence.
                 </p>
             </section>
